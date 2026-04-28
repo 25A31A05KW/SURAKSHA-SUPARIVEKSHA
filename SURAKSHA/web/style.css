@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+#container {
+    margin-top: 80px;
+}
+
+h1 {
+    color: #00d4ff;
+    letter-spacing: 2px;
+}
+
+#statusBox {
+    width: 320px;
+    height: 220px;
+    margin: auto;
+    line-height: 220px;
+    font-size: 40px;
+    font-weight: bold;
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+/* SAFE STATE */
+.safe {
+    background: green;
+}
+
+/* DROWSY STATE */
+.drowsy {
+    background: red;
+    animation: blink 0.6s infinite;
+}
+
+/* blinking effect */
+@keyframes blink {
+    0% {opacity: 1;}
+    50% {opacity: 0.4;}
+    100% {opacity: 1;}
+}
+
+#okBtn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #ff4444;
+    color: white;
+    cursor: pointer;
+    display: none;
+}
+
+#okBtn:hover {
+    background: #ff2222;
+}
